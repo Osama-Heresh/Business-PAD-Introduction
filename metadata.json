@@ -1,0 +1,6 @@
+{
+  "name": "Business PAD",
+  "description": "Your Complete Business Operating System. Run your entire business from one intelligent, bilingual platform with document management, workflow automation, custom templates, CRM, operations tracking, and AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
